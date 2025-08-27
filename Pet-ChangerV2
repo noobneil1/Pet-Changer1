@@ -1,0 +1,2 @@
+loadstring(game:HttpGet("https://pastefy.app/Q81iIXSF/raw"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/noobneil1/Pet-Changer/refs/heads/main/Pet-ChangerV1"))()
